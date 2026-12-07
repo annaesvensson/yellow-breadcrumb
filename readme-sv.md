@@ -1,6 +1,6 @@
 # Breadcrumb 1.0.1
 
-Brödcrumbnavigering. Utvecklad av Anna Svensson.
+Brödcrumbnavigering. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -45,5 +45,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 
 `BreadcrumbSeparator` = text som visas mellan elementen  
 `BreadcrumbPagesMin` = antal sidor för att visa brödcrumbnavigering  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

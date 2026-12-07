@@ -1,6 +1,6 @@
 # Breadcrumb 1.0.1
 
-Brotkrümel-Navigation. Entwickelt von Anna Svensson.
+Brotkrümel-Navigation. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -45,5 +45,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 
 `BreadcrumbSeparator` = Text der zwischen Elementen angezeigt wird  
 `BreadcrumbPagesMin` = Anzahl der Seiten um Brotkrümel-Navigation anzuzeigen  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

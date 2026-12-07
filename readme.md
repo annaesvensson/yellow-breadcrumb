@@ -1,6 +1,6 @@
 # Breadcrumb 1.0.1
 
-Breadcrumb navigation. Developed by Anna Svensson.
+Breadcrumb navigation. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -45,5 +45,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 
 `BreadcrumbSeparator` = text shown between elements  
 `BreadcrumbPagesMin` = number of pages to show breadcrumb navigation  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
